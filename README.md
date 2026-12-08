@@ -35,7 +35,7 @@
 
 ## 📥 Baixar
 
-Baixe o arquivo **`Jak II (USA) PT-BR v1.0.xdelta`** na página de **[versões (Releases)](https://github.com/LamarcKz/jak2-traducao-ptbr/releases/latest)**.
+Baixe o arquivo **`Jak.II.USA.PT-BR.v1.0.xdelta`** na página de **[versões (Releases)](https://github.com/LamarcKz/jak2-traducao-ptbr/releases/latest)**.
 
 > [!IMPORTANT]
 > O patch **não contém o jogo**. Você precisa da sua própria cópia do Jak II americano, em ISO, feita a partir do seu disco.
@@ -67,7 +67,7 @@ Versão europeia (PAL), *Greatest Hits* ou ISO modificada não servem.
 
 1. Baixe o **[Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)** e abra o programa.
 2. Em **Original file**, escolha a ISO do Jak II americano.
-3. Em **XDelta patch**, escolha o `Jak II (USA) PT-BR v1.0.xdelta`.
+3. Em **XDelta patch**, escolha o `Jak.II.USA.PT-BR.v1.0.xdelta`.
 4. Clique em **Apply patch**.
 
 > [!TIP]
@@ -76,7 +76,7 @@ Versão europeia (PAL), *Greatest Hits* ou ISO modificada não servem.
 ### Pela linha de comando (xdelta3)
 
 ```
-xdelta3 -d -s "Jak II (USA) (En,Ja,Fr,De,Es,It,Ko) (v1.00).iso" "Jak II (USA) PT-BR v1.0.xdelta" "Jak II (USA) PT-BR.iso"
+xdelta3 -d -s "Jak II (USA) (En,Ja,Fr,De,Es,It,Ko) (v1.00).iso" "Jak.II.USA.PT-BR.v1.0.xdelta" "Jak II (USA) PT-BR.iso"
 ```
 
 A ISO traduzida tem o mesmo tamanho da original e este MD5: `9a2e73320a9f582dae232f6cb048fe74`.
