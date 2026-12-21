@@ -12,7 +12,7 @@
 ![Idioma](https://img.shields.io/badge/idioma-PT--BR-009c3b?style=for-the-badge)
 [![Downloads](https://img.shields.io/github/downloads/LamarcKz/jak2-traducao-ptbr/total?style=for-the-badge&color=B91C1C&label=downloads)](https://github.com/LamarcKz/jak2-traducao-ptbr/releases)
 
-[Baixar](#-baixar) · [Como aplicar](#-como-aplicar) · [Como jogar](#-como-jogar) · [PC (OpenGOAL)](#-versão-para-pc-opengoal) · [Limitações](#-limitações-conhecidas) · [Dúvidas](#-dúvidas-frequentes)
+[Baixar](#-baixar) · [Como aplicar](#%EF%B8%8F-como-aplicar) · [Como jogar](#%EF%B8%8F-como-jogar) · [PC (OpenGOAL)](#-versão-para-pc-opengoal) · [Limitações](#%EF%B8%8F-limitações-conhecidas) · [Dúvidas](#-dúvidas-frequentes)
 
 </div>
 
