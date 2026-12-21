@@ -4,14 +4,15 @@
 
 # Jak II — Tradução PT-BR
 
-**Tradução para português do Brasil do Jak II de PlayStation 2 (versão americana).**
+**Tradução para português do Brasil do Jak II de PlayStation 2 (versão americana), agora também com legendas das cenas para o OpenGOAL no PC.**
 
 [![Baixar o patch](https://img.shields.io/github/v/release/LamarcKz/jak2-traducao-ptbr?include_prereleases&label=baixar%20o%20patch&style=for-the-badge&color=F97316)](https://github.com/LamarcKz/jak2-traducao-ptbr/releases/latest)
 ![Plataforma](https://img.shields.io/badge/PlayStation%202-USA-1f6feb?style=for-the-badge)
+![OpenGOAL](https://img.shields.io/badge/PC-OpenGOAL-7c3aed?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/idioma-PT--BR-009c3b?style=for-the-badge)
 [![Downloads](https://img.shields.io/github/downloads/LamarcKz/jak2-traducao-ptbr/total?style=for-the-badge&color=B91C1C&label=downloads)](https://github.com/LamarcKz/jak2-traducao-ptbr/releases)
 
-[Baixar](#-baixar) · [Como aplicar](#-como-aplicar) · [Como jogar](#-como-jogar) · [Limitações](#-limitações-conhecidas) · [Dúvidas](#-dúvidas-frequentes)
+[Baixar](#-baixar) · [Como aplicar](#-como-aplicar) · [Como jogar](#-como-jogar) · [PC (OpenGOAL)](#-versão-para-pc-opengoal) · [Limitações](#-limitações-conhecidas) · [Dúvidas](#-dúvidas-frequentes)
 
 </div>
 
@@ -35,7 +36,12 @@
 
 ## 📥 Baixar
 
-Baixe o arquivo **`Jak.II.USA.PT-BR.v1.0.xdelta`** na página de **[versões (Releases)](https://github.com/LamarcKz/jak2-traducao-ptbr/releases/latest)**.
+Na página de **[versões (Releases)](https://github.com/LamarcKz/jak2-traducao-ptbr/releases/latest)**, baixe o arquivo da sua versão:
+
+| Onde você joga | Arquivo |
+|---|---|
+| **PS2 ou PCSX2** (ISO) | `Jak.II.USA.PT-BR.v1.0.xdelta` |
+| **PC com OpenGOAL** | `Jak.II.PT-BR.OpenGOAL.v1.0.zip` (veja [Versão para PC](#-versão-para-pc-opengoal)) |
 
 > [!IMPORTANT]
 > O patch **não contém o jogo**. Você precisa da sua própria cópia do Jak II americano, em ISO, feita a partir do seu disco.
@@ -90,6 +96,27 @@ A ISO traduzida tem o mesmo tamanho da original e este MD5: `9a2e73320a9f582dae2
 > [!NOTE]
 > **RetroAchievements funciona.** O executável do jogo não é alterado, então o hash do RetroAchievements continua o mesmo da ISO original e as conquistas valem normalmente.
 
+## 💻 Versão para PC (OpenGOAL)
+
+O [OpenGOAL](https://opengoal.dev) roda o Jak II direto no PC. Ele já vem com menus em português, feitos pela comunidade do OpenGOAL, mas **as cenas ficam sem legenda em português**. O arquivo desta tradução resolve isso: legendas de todas as 113 cenas, com acentos.
+
+Você precisa do OpenGOAL instalado pelo launcher, com o Jak II já funcionando. Testado no OpenGOAL **v0.3.9**.
+
+### Como instalar
+
+1. Baixe o **`Jak.II.PT-BR.OpenGOAL.v1.0.zip`** nas [Releases](https://github.com/LamarcKz/jak2-traducao-ptbr/releases/latest) e extraia.
+2. No launcher do OpenGOAL, abra o Jak II e clique em **Avançado → Abrir pasta de dados de jogos** (*Advanced → Open Game Data Folder*).
+3. Nessa pasta, entre em `game\assets\jak2\subtitle\`.
+4. Copie o `subtitle_lines_pt-BR.json` do zip para lá e substitua o que já existe.
+5. Volte ao launcher e clique em **Avançado → Compilar** (*Advanced → Compile*). Leva cerca de um minuto.
+6. No jogo, vá em **Opções → Opções do Jogo** e escolha **Idioma das Legendas: Português (Brasil)**.
+
+> [!WARNING]
+> Quando o OpenGOAL é atualizado, ele pode trocar o arquivo de volta pelo original. Se as cenas voltarem sem legenda, repita os passos 2 a 5.
+
+> [!TIP]
+> Quer guardar o arquivo original? Antes do passo 4, faça uma cópia do `subtitle_lines_pt-BR.json` que já está na pasta.
+
 ## ⚠️ Limitações conhecidas
 
 - Algumas palavras desenhadas como imagem continuam em inglês: o HUD das corridas (*LAP*, *TIME*, *1st/2nd*), o *MISS* do minijogo do Hip Hog, um cartão de título da abertura e placas do cenário.
@@ -117,6 +144,18 @@ A ISO traduzida tem a mesma estrutura do disco original, então deve rodar onde 
 </details>
 
 <details>
+<summary><b>Qual a diferença entre a versão PS2 e a do OpenGOAL?</b></summary>
+
+A do PS2 traduz tudo: menus, missões, dicas e legendas das cenas. A do OpenGOAL traz só as legendas das cenas, porque os menus do OpenGOAL já vêm em português.
+</details>
+
+<details>
+<summary><b>No OpenGOAL, a compilação deu erro.</b></summary>
+
+Pode ser uma versão nova do OpenGOAL que mudou as cenas. Coloque de volta o arquivo original, compile de novo e abra uma [issue](https://github.com/LamarcKz/jak2-traducao-ptbr/issues) dizendo a versão do OpenGOAL.
+</details>
+
+<details>
 <summary><b>Encontrei um erro de tradução.</b></summary>
 
 Abra uma [issue](https://github.com/LamarcKz/jak2-traducao-ptbr/issues) com uma foto da tela e o texto certo.
@@ -132,4 +171,4 @@ Tradução, fonte acentuada e ferramentas por **[LamarcKz](https://github.com/La
 
 ## ⚖️ Aviso legal
 
-Projeto de fã, sem fins lucrativos e sem ligação com a Naughty Dog ou a Sony Interactive Entertainment. Jak II é marca registrada da Sony Interactive Entertainment. Este repositório distribui apenas um patch com as diferenças da tradução: **nenhum arquivo do jogo é distribuído**. Use o patch só com uma cópia do jogo que você possui.
+Projeto de fã, sem fins lucrativos e sem ligação com a Naughty Dog ou a Sony Interactive Entertainment. Jak II é marca registrada da Sony Interactive Entertainment. Este repositório distribui apenas um patch com as diferenças da tradução e o texto das legendas para o OpenGOAL: **nenhum arquivo do jogo é distribuído**. O OpenGOAL é um projeto independente, sem ligação com esta tradução. Use o patch só com uma cópia do jogo que você possui.
