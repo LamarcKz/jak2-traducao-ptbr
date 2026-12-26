@@ -1,0 +1,75 @@
+name: Algo não funciona
+description: Legendas que não aparecem, erro ao aplicar o patch, erro ao compilar ou travamento.
+title: "[Problema] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar! Quanto mais completo, mais rápido dá para achar a causa.
+  - type: dropdown
+    id: plataforma
+    attributes:
+      label: Onde você joga?
+      options:
+        - PC com OpenGOAL
+        - PCSX2 (emulador)
+        - PlayStation 2
+    validations:
+      required: true
+  - type: input
+    id: versao-traducao
+    attributes:
+      label: Qual arquivo da tradução você baixou?
+      description: O nome completo do arquivo.
+      placeholder: Jak.II.PT-BR.OpenGOAL.v1.1.zip
+    validations:
+      required: true
+  - type: input
+    id: versao-programa
+    attributes:
+      label: Qual a versão do OpenGOAL ou do PCSX2?
+      description: No OpenGOAL, a versão aparece no launcher. No PlayStation 2, escreva "PS2".
+      placeholder: v0.4.2
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que acontece?
+      description: Diga também o que você esperava e em que cena ou menu acontece.
+      placeholder: As legendas não aparecem na primeira cena com o Torn.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: O que você fez até o problema aparecer?
+      placeholder: |
+        1. Copiei o arquivo para a pasta...
+        2. Cliquei em Avançado → Compilar...
+        3. Abri o jogo e...
+    validations:
+      required: true
+  - type: checkboxes
+    id: opengoal
+    attributes:
+      label: Só para OpenGOAL
+      description: Marque o que você já conferiu.
+      options:
+        - label: A opção **Legendas** está ligada em Opções → Opções do Jogo
+        - label: O **Idioma das Legendas** está em Português (Brasil)
+        - label: Cliquei em **Avançado → Compilar** depois de copiar o arquivo
+        - label: A compilação terminou sem erro
+        - label: Copiei o arquivo de novo depois da última atualização do OpenGOAL
+  - type: input
+    id: md5
+    attributes:
+      label: "Só para PS2 e PCSX2: MD5 da ISO original"
+      description: O README mostra como conferir, na seção "Qual ISO usar".
+      placeholder: 2544e1a72a4769ea707244e0c7a9a072
+  - type: textarea
+    id: anexos
+    attributes:
+      label: Fotos da tela ou mensagem de erro
+      description: Arraste as imagens para cá ou cole o texto do erro. Não envie a ISO nem arquivos do jogo.

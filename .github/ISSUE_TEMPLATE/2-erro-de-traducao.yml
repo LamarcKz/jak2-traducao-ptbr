@@ -1,0 +1,41 @@
+name: Erro de tradução
+description: Texto errado, estranho, cortado ou que ficou em inglês.
+title: "[Tradução] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: plataforma
+    attributes:
+      label: Onde você joga?
+      description: No OpenGOAL, os menus são da comunidade do OpenGOAL. Esta tradução cuida só das legendas das cenas.
+      options:
+        - PC com OpenGOAL
+        - PCSX2 (emulador)
+        - PlayStation 2
+    validations:
+      required: true
+  - type: input
+    id: local
+    attributes:
+      label: Em que cena, missão ou menu aparece?
+      placeholder: Cena com o Torn, antes da missão da Estação de Bombeamento
+    validations:
+      required: true
+  - type: textarea
+    id: atual
+    attributes:
+      label: Como está escrito?
+    validations:
+      required: true
+  - type: textarea
+    id: sugestao
+    attributes:
+      label: Como deveria ser?
+      description: Se não souber, explique o que ficou estranho.
+    validations:
+      required: true
+  - type: textarea
+    id: foto
+    attributes:
+      label: Foto da tela
+      description: Arraste a imagem para cá.

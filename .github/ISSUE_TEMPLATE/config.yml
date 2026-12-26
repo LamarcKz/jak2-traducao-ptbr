@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Dúvidas frequentes
+    url: https://github.com/LamarcKz/jak2-traducao-ptbr#-dúvidas-frequentes
+    about: Veja aqui antes de abrir uma issue. Sua dúvida pode já ter resposta.
+  - name: Problema no próprio OpenGOAL
+    url: https://github.com/open-goal/jak-project/issues
+    about: Erros do jogo que também acontecem sem esta tradução.

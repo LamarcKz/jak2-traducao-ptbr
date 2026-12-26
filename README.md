@@ -12,7 +12,7 @@
 ![Idioma](https://img.shields.io/badge/idioma-PT--BR-009c3b?style=for-the-badge)
 [![Downloads](https://img.shields.io/github/downloads/LamarcKz/jak2-traducao-ptbr/total?style=for-the-badge&color=B91C1C&label=downloads)](https://github.com/LamarcKz/jak2-traducao-ptbr/releases)
 
-[Baixar](#-baixar) · [Como aplicar](#%EF%B8%8F-como-aplicar) · [Como jogar](#%EF%B8%8F-como-jogar) · [PC (OpenGOAL)](#-versão-para-pc-opengoal) · [Limitações](#%EF%B8%8F-limitações-conhecidas) · [Dúvidas](#-dúvidas-frequentes)
+[Baixar](#-baixar) · [Como aplicar](#%EF%B8%8F-como-aplicar) · [Como jogar](#%EF%B8%8F-como-jogar) · [PC (OpenGOAL)](#-versão-para-pc-opengoal) · [Limitações](#%EF%B8%8F-limitações-conhecidas) · [Dúvidas](#-dúvidas-frequentes) · [Relatar problema](#-encontrou-um-problema)
 
 </div>
 
@@ -41,7 +41,7 @@ Na página de **[versões (Releases)](https://github.com/LamarcKz/jak2-traducao-
 | Onde você joga | Arquivo |
 |---|---|
 | **PS2 ou PCSX2** (ISO) | `Jak.II.USA.PT-BR.v1.0.xdelta` |
-| **PC com OpenGOAL** | `Jak.II.PT-BR.OpenGOAL.v1.0.zip` (veja [Versão para PC](#-versão-para-pc-opengoal)) |
+| **PC com OpenGOAL** | `Jak.II.PT-BR.OpenGOAL.v1.1.zip` (veja [Versão para PC](#-versão-para-pc-opengoal)) |
 
 > [!IMPORTANT]
 > O patch **não contém o jogo**. Você precisa da sua própria cópia do Jak II americano, em ISO, feita a partir do seu disco.
@@ -100,16 +100,19 @@ A ISO traduzida tem o mesmo tamanho da original e este MD5: `9a2e73320a9f582dae2
 
 O [OpenGOAL](https://opengoal.dev) roda o Jak II direto no PC. Ele já vem com menus em português, feitos pela comunidade do OpenGOAL, mas **as cenas ficam sem legenda em português**. O arquivo desta tradução resolve isso: legendas de todas as 113 cenas, com acentos.
 
-Você precisa do OpenGOAL instalado pelo launcher, com o Jak II já funcionando. Testado no OpenGOAL **v0.3.9**.
+Você precisa do OpenGOAL instalado pelo launcher, com o Jak II já funcionando. Testado no OpenGOAL **v0.3.9** e **v0.4.2**.
 
 ### Como instalar
 
-1. Baixe o **`Jak.II.PT-BR.OpenGOAL.v1.0.zip`** nas [Releases](https://github.com/LamarcKz/jak2-traducao-ptbr/releases/latest) e extraia.
+1. Baixe o **`Jak.II.PT-BR.OpenGOAL.v1.1.zip`** nas [Releases](https://github.com/LamarcKz/jak2-traducao-ptbr/releases/latest) e extraia.
 2. No launcher do OpenGOAL, abra o Jak II e clique em **Avançado → Abrir pasta de dados de jogos** (*Advanced → Open Game Data Folder*).
 3. Nessa pasta, entre em `game\assets\jak2\subtitle\`.
 4. Copie o `subtitle_lines_pt-BR.json` do zip para lá e substitua o que já existe.
 5. Volte ao launcher e clique em **Avançado → Compilar** (*Advanced → Compile*). Leva cerca de um minuto.
-6. No jogo, vá em **Opções → Opções do Jogo** e escolha **Idioma das Legendas: Português (Brasil)**.
+6. No jogo, vá em **Opções → Opções do Jogo**, **ligue a opção Legendas** e escolha **Idioma das Legendas: Português (Brasil)**.
+
+> [!IMPORTANT]
+> No OpenGOAL, a opção **Legendas** vem **desligada**. Sem ligar, as cenas ficam sem texto mesmo com tudo instalado certo. Não confunda com **Sugestões de legendas**, que já vem ativada e não vale para as cenas. Durante uma cena, o botão **Quadrado** também liga e desliga as legendas.
 
 > [!WARNING]
 > Quando o OpenGOAL é atualizado, ele pode trocar o arquivo de volta pelo original. Se as cenas voltarem sem legenda, repita os passos 2 a 5.
@@ -150,16 +153,45 @@ A do PS2 traduz tudo: menus, missões, dicas e legendas das cenas. A do OpenGOAL
 </details>
 
 <details>
+<summary><b>No OpenGOAL, as legendas não aparecem nas cenas.</b></summary>
+
+1. Em **Opções → Opções do Jogo**, veja se **Legendas** está em **Ativado** (não é a opção **Sugestões de legendas**) e se o idioma é **Português (Brasil)**.
+2. Use o `Jak.II.PT-BR.OpenGOAL.v1.1.zip`. Com o zip v1.0, o OpenGOAL podia ignorar o arquivo ao compilar, sem mostrar erro.
+3. Copie o arquivo de novo e clique em **Avançado → Compilar**, principalmente se o OpenGOAL foi atualizado.
+</details>
+
+<details>
+<summary><b>Por que o arquivo de legendas tem data de 2099?</b></summary>
+
+É de propósito. O OpenGOAL só recompila arquivos mais novos que a última compilação, e essa data garante que as legendas entrem no jogo.
+</details>
+
+<details>
 <summary><b>No OpenGOAL, a compilação deu erro.</b></summary>
 
-Pode ser uma versão nova do OpenGOAL que mudou as cenas. Coloque de volta o arquivo original, compile de novo e abra uma [issue](https://github.com/LamarcKz/jak2-traducao-ptbr/issues) dizendo a versão do OpenGOAL.
+Pode ser uma versão nova do OpenGOAL que mudou as cenas. Coloque de volta o arquivo original, compile de novo e [abra uma issue](https://github.com/LamarcKz/jak2-traducao-ptbr/issues/new/choose) com a versão do OpenGOAL.
 </details>
 
 <details>
 <summary><b>Encontrei um erro de tradução.</b></summary>
 
-Abra uma [issue](https://github.com/LamarcKz/jak2-traducao-ptbr/issues) com uma foto da tela e o texto certo.
+[Abra uma issue](https://github.com/LamarcKz/jak2-traducao-ptbr/issues/new/choose) em **Erro de tradução**, com uma foto da tela e o texto certo.
 </details>
+
+## 🐞 Encontrou um problema?
+
+Veja antes as [dúvidas frequentes](#-dúvidas-frequentes). Se não resolver, **[abra uma issue](https://github.com/LamarcKz/jak2-traducao-ptbr/issues/new/choose)** e escolha o tipo:
+
+| Tipo | Quando usar |
+|---|---|
+| **Algo não funciona** | Legendas que não aparecem, erro no patch, erro ao compilar ou travamento |
+| **Erro de tradução** | Texto errado, estranho, cortado ou em inglês |
+| **Sugestão** | Ideias para melhorar a tradução ou as instruções |
+
+O formulário já pergunta o que é preciso para achar a causa: onde você joga, o arquivo que baixou, a versão do OpenGOAL ou do PCSX2, o que você fez e uma foto da tela.
+
+> [!CAUTION]
+> Não envie a ISO nem arquivos do jogo na issue.
 
 ## 📝 Versões
 
